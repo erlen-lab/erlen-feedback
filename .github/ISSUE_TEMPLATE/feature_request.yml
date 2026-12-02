@@ -1,0 +1,19 @@
+name: Feature request
+description: Suggest an improvement, new analysis, or engine option
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What would you like erlen to support?
+      description: Describe the use case in molecular simulation or quantum chemistry and how you would expect it to work.
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Additional context
+      description: Links to papers, file formats, or reference implementations if relevant.
+    validations:
+      required: false

@@ -1,0 +1,45 @@
+name: Bug report
+description: Report unexpected behavior, crashes, or calculation/analysis issues in erlen
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: input
+    id: version
+    attributes:
+      label: erlen version
+      description: From Settings → About & License or `erlen --version`
+      placeholder: "e.g. 1.0.0"
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options:
+        - Linux (.deb)
+        - Linux (.rpm)
+        - Linux (AppImage)
+        - macOS (Apple Silicon .dmg)
+    validations:
+      required: true
+  - type: input
+    id: component
+    attributes:
+      label: Area / Engine
+      description: e.g. Workflows Map, Box Setup, OpenMM, ORCA, Analyze (MSD), erlen-agent
+    validations:
+      required: false
+  - type: textarea
+    id: description
+    attributes:
+      label: What happened?
+      description: Describe what you did, what you expected, and what happened instead. Include any error message or log output.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce / Workflow or job details
+      description: Please share the minimal TOML workflow or command (do not attach confidential or proprietary structures).
+    validations:
+      required: false
